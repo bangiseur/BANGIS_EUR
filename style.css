@@ -1,0 +1,56 @@
+
+body {
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: #eaf5e9;
+}
+
+h1 {
+    color: #176b35;
+}
+
+.decorations {
+    margin: 20px;
+}
+
+button {
+    padding: 12px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    background: #218c4b;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #126333;
+}
+
+#treeContainer {
+    position: relative;
+    width: min(90vw, 600px);
+    margin: 25px auto;
+}
+
+#tree {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#ornaments {
+    position: absolute;
+    inset: 0;
+}
+
+.ornament {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    cursor: pointer;
+    user-select: none;
+}
